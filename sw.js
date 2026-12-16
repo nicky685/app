@@ -1,5 +1,5 @@
 // Кэш для офлайн-игры. Чтобы выпустить обновление игры, поменяй номер версии ниже.
-const CACHE = "perekup-v1";
+const CACHE = "perekup-v2";
 const CORE = ["./", "index.html", "manifest.json", "icon-192.png", "icon-512.png"];
 
 self.addEventListener("install", (e) => {
